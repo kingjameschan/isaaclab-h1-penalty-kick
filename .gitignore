@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+runs/
+logs/
+artifacts/
+*.log
+*.tmp
+*.dmp

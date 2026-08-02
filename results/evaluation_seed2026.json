@@ -1,0 +1,21 @@
+{
+  "checkpoint": "pretrained/h1_penalty_policy.pt",
+  "completed_episodes": 4109,
+  "fall_rate": 0.0,
+  "falls": 0,
+  "fix_root": false,
+  "goal_line_crossing_rate": 1.0,
+  "goal_line_crossings": 4109,
+  "goal_rate": 1.0,
+  "goal_x": 5.5,
+  "goals": 4109,
+  "kick_rate": 1.0,
+  "kicks": 4109,
+  "miss_high_rate": 0.0,
+  "miss_wide_rate": 0.0,
+  "misses_high": 0,
+  "misses_wide": 0,
+  "requested_episodes": 4096,
+  "seed": 2026,
+  "stage": 2
+}
